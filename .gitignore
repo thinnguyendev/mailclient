@@ -1,0 +1,7 @@
+node_modules/
+dist/
+*.log
+# configuration, secrets and server operations notes stay on the server
+*.env
+.env*
+AGENTS.md

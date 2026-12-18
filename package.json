@@ -1,0 +1,22 @@
+{
+  "name": "mailclient",
+  "version": "1.0.0",
+  "description": "Lightweight Material 3 webmail + admin for Stalwart (JMAP)",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "deploy": "npm run build && rsync -a --delete dist/ /var/www/mailclient/",
+    "e2e": "rolldown tests/e2e.ts --format esm --platform node -o /tmp/mc-e2e.mjs && node /tmp/mc-e2e.mjs"
+  },
+  "type": "module",
+  "dependencies": {
+    "@material/web": "2.5.0",
+    "lit": "3.3.3"
+  },
+  "devDependencies": {
+    "typescript": "7.0.2",
+    "vite": "8.3.8"
+  },
+  "private": true
+}
